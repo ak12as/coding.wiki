@@ -1,5 +1,6 @@
 Welcome to the coding wiki!
-1.#include <stdio.h>
+1. POSITIVE OR NEGATIVE NUMBER IN C
+#include <stdio.h>
  
 void main()
 {
@@ -13,7 +14,8 @@ void main()
         printf("%d is a negative number \n", number);
 }
 
-2.#include <stdio.h>
+2. C Program to Find Sum of Digits of a Number
+#include <stdio.h>
  
 int main(void)
 {
@@ -31,7 +33,8 @@ int main(void)
     return 0;
 }
 
-3.#include <stdio.h>
+3. TO CHECK WHETHER THE NUMBER IS PRIME NUMBER OR NOT
+#include <stdio.h>
 #include <stdlib.h>
  
 void main()
@@ -61,7 +64,7 @@ void main()
         printf("%d is not a prime number \n", num);
 }
 
-4. 
+4.To check whether a given number is an Armstrong number or not. 
 #include <stdio.h>
 #include <math.h>
  
@@ -85,7 +88,8 @@ void main()
         printf ("The given number is not an Armstrong number");
 }
 
-5.#include <stdio.h>
+5. C program that converts a given number of days into equivalent years, weeks, and days
+#include <stdio.h>
  
 void main()
 {
@@ -100,7 +104,7 @@ void main()
             ndays, year, week, days);
 }
 
-6. 
+6. C program t0 check whether a given year is a leap year or not
 #include<stdio.h>
 void main()
 {
@@ -118,7 +122,8 @@ void main()
         printf("%d is not a leap year \n", year);
 }
 
-7.#include <stdio.h>
+7. C program to calculate the electricity bill based on the number of units consumed
+#include <stdio.h>
 int electricity_bill(int units)
 {
     if (units <= 50)
@@ -147,7 +152,8 @@ int main()
     return 0;
 }
 
-8.#include <stdio.h>
+8.C program that generates and prints the first 'n' Fibonacci numbers, where 'n' is a value entered by the user
+#include <stdio.h>
  
 void main()
 {
@@ -169,7 +175,8 @@ void main()
    }
 }
 
-9.#include <stdio.h>
+9.C program calculates the factorial of a given number entered by the user
+#include <stdio.h>
 void main()
 {
     int fact = 1, n;
@@ -187,7 +194,8 @@ void main()
     printf("Factorial of %d = %5d\n", n, fact);
 }
 
-10.#include <stdio.h>
+10.C program that generates a diamond pattern made of asterisks 
+#include <stdio.h>
  
 int main()
 {
@@ -218,7 +226,8 @@ int main()
       return 0;
 }
 
-11.#include <stdio.h>
+11.C program converts a binary number entered by the user into its equivalent decimal representation
+#include <stdio.h>
  
 void main()
 {
@@ -238,7 +247,8 @@ void main()
     printf("Its decimal equivalent is = %d \n", decimal_val);
 }
 
-12.#include <stdio.h>
+12.C program is designed to convert a temperature value from Fahrenheit to Celsius
+#include <stdio.h>
 int main()
 {
     double Fahrenheit, Celsius;
@@ -251,7 +261,8 @@ int main()
     return 0;
 }
 
-13.#include <stdio.h>
+13. C program converts a temperature value from Celsius to Fahrenheit
+#include <stdio.h>
  
 int main()
 {
@@ -268,7 +279,8 @@ int main()
     return 0;
 }
 
-14.#include <stdio.h>
+14. C program that demonstrates the usage of unions
+#include <stdio.h>
  
 void main()
 {
@@ -289,7 +301,8 @@ void main()
     printf("%d %f %c\n", u.m, u.n, u.ch);
 }
 
-15.#include <stdio.h>
+15.C program that calculates the square root of a number entered by the user and then prints both the original number and its square root
+#include <stdio.h>
 int main()
 {
     double n;
@@ -301,7 +314,7 @@ int main()
     return 0;
 }
 
-16. 
+16. C program calculates the simple interest and total amount based on the principal amount, rate of interest, and time provided by the user
 #include<stdio.h>
 int main()
 {
@@ -322,7 +335,8 @@ int main()
     return 0;
 }
 
-17.#include <math.h>
+17. C program calculates the sum of an Arithmetic Progression series
+#include <math.h>
  
 int main()
 {
@@ -348,7 +362,8 @@ int main()
      return 0;
 }
 
-18.#include <stdio.h>
+18.C program calculates the area of a triangle given the base and height entered by the user
+#include <stdio.h>
 void main()
 {
     float base,height;
@@ -358,7 +373,8 @@ void main()
     printf("Area of Triangle is %0.2f",area);
 }
 
-19.#include <stdio.h>
+19.C program calculates the area of a trapezium 
+#include <stdio.h>
  
 int main()
 {
@@ -372,7 +388,8 @@ int main()
     return 0;
 }
 
-20.#include <stdio.h>
+20.C program calculates the sum of all elements in an array
+#include <stdio.h>
 #include <malloc.h>
  
 void main()
