@@ -388,7 +388,7 @@ int main()
     return 0;
 }
 
-20.C program calculates the sum of all elements in an array
+20.C program calculates the sum of all elements in an array using pointer
 #include <stdio.h>
 #include <malloc.h>
  
@@ -416,4 +416,221 @@ void main()
  
         printf("Sum of all elements in array = %d\n", sum);
         return 0;
+}
+
+21. C Program to Swap Two Numbers
+#include <stdio.h>
+void swap(float *ptr1, float *ptr2)
+{
+    float temp;
+    temp = *ptr1;
+    *ptr1 = *ptr2;
+    *ptr2 = temp;
+}
+ 
+int main(void)
+{float m, n;
+    printf("Enter the value of M (accepted decimal values): ");
+    scanf("%f", &m);
+    printf("Enter the value of N (accepted decimal values): ");
+    scanf("%f", &n);   
+    printf("Before swapping : M = %5.2f\tN = %5.2f\n", m, n);
+    swap(&m, &n);
+    printf("After swapping : M  = %5.2f\tN = %5.2f\n", m, n);
+}
+
+22.C Program to Find the Largest Number Among Three Numbers
+#include <stdio.h>
+ 
+int main()
+{
+    int a, b, c;
+    printf("Enter three numbers: \na: ");
+    scanf("%d", &a);
+    printf("b: ");
+    scanf("%d", &b);
+    printf("c: ");
+    scanf("%d", &c);
+    if (a > b && a > c)
+        printf("Biggest number is %d", a);
+    if (b > a && b > c)
+        printf("Biggest number is %d", b);
+    if (c > a && c > b)
+        printf("Biggest number is %d", c);
+    return 0;
+}
+
+23.Sum of First N Natural Numbers in C
+#include <stdio.h>
+ 
+int main()
+{
+    int n;
+    printf("Enter number:");
+    scanf("%d",&n);
+    int sum=0;
+    for(int i=1;i<=n;i++)
+    sum += i;
+    printf("sum of first %d numbers is: %d",n,sum);
+    return 0;
+}
+
+24.C Program to Add Two Numbers
+ 
+#include <stdio.h>
+ 
+int main()
+{
+    int a,b;
+    printf("Enter Two Numbers: ");
+    scanf("%d %d",&a,&b);
+    int sum=a+b;
+    printf("Sum of %d and %d is: %d ",a,b,sum);
+ 
+    return 0;
+}
+
+25.C Program to Find Quotient and Remainder
+#include <stdio.h>
+ 
+int main()
+{
+    int a,b;
+    printf("Enter Dividend: ");
+    scanf("%d",&a);
+    printf("Enter Divisor: ");
+    scanf("%d",&b);
+    int quotient = a/b;
+    int remainder = a%b;
+    printf("Quotient is : %d\nRemainder is: %d",quotient,remainder);
+    return 0;
+}
+
+26.C Program to Find Square Root of a Number
+#include <stdio.h>
+int main()
+{
+    double n;
+    printf("Enter number: ");
+    scanf("%lf",&n);
+    double square_root=sqrt(n);
+    printf("Number is %0.2lf and its square root is: %0.2lf",n,sqrt(n));
+    return 0;
+}
+
+27.C Program to Find Area of Rhombus
+#include <stdio.h>
+int main()
+{
+    float diagonal1, diagonal2;
+    float area;
+ 
+    printf("Enter diagonals of the given rhombus: \n ");
+    scanf("%f%f", &diagonal1, &diagonal2);
+    area = 0.5 * diagonal1 * diagonal2;
+    printf("Area of rhombus is: %.3f \n", area);
+    return 0;
+}
+
+28.C Program to Find the Number of Elements in an Array
+
+    #include <stdio.h>
+    #include <stdlib.h>
+    #include <unistd.h>
+ 
+    int main()
+    {
+        int array[] = {15, 50, 34, 20, 10, 79, 100};
+        int n; 
+        n = sizeof(array);
+        printf("Size of the given array is %d\n", n/sizeof(int));
+        return 0;
+    }
+29.C Program to Find Missing Numbers in Array
+#include <stdio.h>
+ 
+void main()
+{
+    int n, i, j, c, t, b;
+ 
+    printf("Enter size of array : ");
+    scanf("%d", &n);
+    int array[n - 1];     /* array size-1 */
+    printf("Enter elements into array : \n");
+    for (i = 0; i < n - 1; i++)    
+        scanf("%d", &array[i]);
+    b = array[0];
+    for (i = 1; i < n - 1; i++)
+        b = b ^ array[i];
+    for (i = 2, c = 1; i <= n; i++)
+        c = c ^ i; 
+    c = c ^ b;  
+    printf("Missing element is : %d \n", c);
+}
+
+30.C program to Compare Two Strings
+#include <stdio.h>
+ 
+int main ()
+{
+	int count1 = 0, count2 = 0, flag = 0, i;
+	char string1[30], string2[30];
+ 
+	printf ("Enter the First string\n");
+	gets (string1);
+ 
+	printf ("Enter the Second string\n");
+	gets (string2);
+ 
+	while (string1[count1] != '\0')
+		count1 ++;
+ 
+	while (string2[count2] != '\0')
+		count2 ++;
+ 
+	i = 0;
+ 
+	while (string1[i] == string2[i] && string1[i] != '\0')
+       {
+		i ++;
+	}
+ 
+	if (string1[i] > string2[i])
+		printf ("First string is greater than Second string\n");
+	else if (string1[i] < string2[i])
+		printf("Second string is greater than First string\n");
+	else
+		printf ("Both strings are EQUAL\n");
+ 
+	return 0;
+}
+
+31.Sum of Natural Numbers using Recursion in C
+#include <stdio.h>
+void display_sum(int);
+ 
+int main()
+{
+    int num;
+ 
+    printf("Enter the Nth number: ");
+    scanf("%d", &num);
+    display_sum(num);
+    return 0;
+}
+ 
+void display_sum(int num)
+{
+    static int sum = 0;
+ 
+    if (num == 0)
+    {
+        printf("Sum of first N numbers is %d\n", sum);
+        return;
+    }
+    else
+    {
+        sum += num;
+        display_sum(--num);
+    }
 }
